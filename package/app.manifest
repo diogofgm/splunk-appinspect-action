@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "2.0.0",
+  "info": {
+    "title": "Sample Add-on",
+    "id": {
+      "group": null,
+      "name": "TA-sample",
+      "version": "0.0.1"
+    },
+    "author": [
+      {
+        "name": "Test",
+        "email": "test@example.com",
+        "company": "Test"
+      }
+    ],
+    "releaseDate": null,
+    "description": "Sample add-on used to exercise the appinspect workflow.",
+    "classification": {
+      "intendedAudience": "IT",
+      "categories": ["IT Operations"],
+      "developmentStatus": "Production/Stable"
+    },
+    "license": {
+      "name": "Apache License 2.0",
+      "text": null,
+      "uri": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "releaseNotes": {
+      "name": null,
+      "text": null,
+      "uri": null
+    }
+  },
+  "dependencies": null,
+  "tasks": null,
+  "inputGroups": null,
+  "incompatibleApps": null,
+  "platformRequirements": null,
+  "supportedDeployments": ["_standalone", "_distributed"],
+  "targetWorkloads": null
+}
