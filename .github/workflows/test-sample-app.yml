@@ -1,0 +1,16 @@
+# Calls the reusable workflow against the minimal add-on in package/.
+# The called workflow checks out this repository, so the fixture has to live
+# at package/default/app.conf rather than under a subdirectory.
+name: Test sample app
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  appinspect:
+    uses: ./.github/workflows/splunk-appinspect-action.yaml
