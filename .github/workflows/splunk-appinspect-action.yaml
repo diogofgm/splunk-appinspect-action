@@ -49,7 +49,7 @@ jobs:
         run: |
           mkdir dist
           slim package output/${{ steps.addon_name.outputs.ADDON_NAME }} -o dist/
-      - uses: actions/upload-artifact@v5.0.0
+      - uses: actions/upload-artifact@v7.0.2
         with:
           name: ${{ steps.addon_name.outputs.ADDON_NAME }}-${{ steps.addon_version.outputs.ADDON_VERSION }}.tar.gz
           path: dist/
@@ -82,7 +82,7 @@ jobs:
         with:
           app_path: dist/${{ needs.build.outputs.addon_name }}-${{ needs.build.outputs.addon_version }}.tar.gz
           included_tags: ${{ matrix.tags }}
-      - uses: actions/upload-artifact@v5.0.0
+      - uses: actions/upload-artifact@v7.0.2
         with:
           name: appinspect_result_${{ matrix.tags }}.json
           path: appinspect_result.json
