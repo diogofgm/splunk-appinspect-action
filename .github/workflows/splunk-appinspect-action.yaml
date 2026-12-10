@@ -22,7 +22,7 @@ jobs:
       addon_version: ${{ steps.addon_version.outputs.ADDON_VERSION }}
     steps:
       - uses: actions/checkout@v5.0.0
-      - uses: actions/setup-python@v6.0.0
+      - uses: actions/setup-python@v7.1.0
         with:
           python-version: ${{ inputs.python_version }}
       - name: Get version
@@ -71,7 +71,7 @@ jobs:
           - "splunk_appinspect"
     steps:
       - uses: actions/checkout@v4.2.1
-      - uses: actions/setup-python@v6.0.0
+      - uses: actions/setup-python@v7.1.0
         with:
           python-version: ${{ inputs.python_version }}
       - uses: actions/download-artifact@v6.0.0
