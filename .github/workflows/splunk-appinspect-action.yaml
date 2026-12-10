@@ -78,7 +78,7 @@ jobs:
         with:
           name: ${{ needs.build.outputs.addon_name }}-${{ needs.build.outputs.addon_version }}.tar.gz
           path: dist
-      - uses: splunk/appinspect-cli-action@v2.18.0
+      - uses: splunk/appinspect-cli-action@v2.18.1
         with:
           app_path: dist/${{ needs.build.outputs.addon_name }}-${{ needs.build.outputs.addon_version }}.tar.gz
           included_tags: ${{ matrix.tags }}
